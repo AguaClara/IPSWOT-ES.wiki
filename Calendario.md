@@ -1,4 +1,4 @@
-| Fecha | | Presentación | Pre Discussion Video |Pre Discussion Readings | Tarea |
+| Fecha | | Presentación | Video |Libro de Texto | Tarea |
 | ---|---|---|---|---|---|
 | 02/06 | |  [Floculación](https://github.com/AguaClara/IPSWOT-ES/raw/main/Floculación.pptx) | |||
 | 02/13 | |  [Floculación](https://github.com/AguaClara/IPSWOT-ES/raw/main/Floculación.pptx) | |[Floculación Diseño](https://aguaclara.github.io/Textbook/Flocculation/Floc_Design.html) | [Floculación](https://github.com/AguaClara/IPSWOT-ES/wiki/Floculación) |
