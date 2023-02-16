@@ -5,3 +5,5 @@
 | 02/27 | |  [Quimicos](https://github.com/AguaClara/IPSWOT-ES/raw/main/Quimicos.pptx) | |[Medición y Control de Flujo](https://aguaclara.github.io/Textbook/Flow_Control_and_Measurement/FCM_Design.html) | [Quimicos](https://github.com/AguaClara/IPSWOT-ES/wiki/Quimicos) |
 | 03/06 | |  [Entrada](https://github.com/AguaClara/IPSWOT-ES/raw/main/Entrada.pptx) | |[Diseño del tanque de entrada](https://aguaclara.github.io/Textbook/Flow_Control_and_Measurement/ET_Design.html) | [Tanque de entrada](https://github.com/AguaClara/IPSWOT-ES/wiki/ET) |
 ![](https://i.ytimg.com/vi/sBsTI31tl_o/hqdefault.jpg?sqp=-oaymwE1CKgBEF5IVfKriqkDKAgBFQAAiEIYAXABwAEG8AEB-AH-CYAC0AWKAgwIABABGFQgVihlMA8=&rs=AOn4CLDJ5S3FjDHXxChwAyLRO_0k5m3ZhQ)
+
+[![](https://i.ytimg.com/vi/sBsTI31tl_o/hqdefault.jpg?sqp=-oaymwE1CKgBEF5IVfKriqkDKAgBFQAAiEIYAXABwAEG8AEB-AH-CYAC0AWKAgwIABABGFQgVihlMA8=&rs=AOn4CLDJ5S3FjDHXxChwAyLRO_0k5m3ZhQ)](aguaclarareach.org)
