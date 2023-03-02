@@ -1,1 +1,1 @@
-Welcome to the IPSWOT-ES wiki!
+Bienvenidos al sitio de capacitación para socios de implementación de AguaClara. 
