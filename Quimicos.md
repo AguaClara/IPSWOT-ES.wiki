@@ -3,4 +3,4 @@ Explorar las relaciones entre los parámetros de diseño del dosificador y confi
 
 # Retos
 
-1.
+1. 
