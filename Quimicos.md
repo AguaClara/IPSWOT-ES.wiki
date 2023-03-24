@@ -8,7 +8,9 @@ Vamos a manipular el diseño del modulo de tubos de dosificación para el coagul
 Abre la tabla de variables ![tabla de variables](https://github.com/AguaClara/IPSWOT-ES/raw/main/images/coagVariableTable.png). 
 En la tabla el número de mangueras es la variable con nombre "N". El largo de las mangueras es la variable con nombre "L".
 
-1. ¿Cuantas mangueras tiene el módulo dado las entradas ( Caudal de la planta: 60 L/s, Concentracion madre: 120 g/L, Dosis maximo: 50 mg/L, Maximo largo de las mangueras: 1.5 m)?
-1. ¿Qué tan largos son las mangueras?
+1. dado las entradas ( Caudal de la planta: 60 L/s, Concentracion madre: 120 g/L, Dosis maximo: 50 mg/L, Maximo largo de las mangueras: 1.5 m)
+   1. ¿Cuantas mangueras tiene el módulo ?
+   1. ¿Qué tan largos son las mangueras?
 1. Aumenta el caudal de la planta a 65 L/s. 
-  1. ¿Cuantas mangueras tiene el módulo? 
+
+   1. ¿Cuantas mangueras tiene el módulo? 
