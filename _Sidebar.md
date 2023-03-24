@@ -4,5 +4,5 @@
 
 ## Tareas
 * [[Floculación|Floculación]]
-* [[Quimicos|Quimicos]]
+* [[Mangueras de Dosificación|Mangueras de Dosificación]]
 * [[Entrada|Entrada]]
