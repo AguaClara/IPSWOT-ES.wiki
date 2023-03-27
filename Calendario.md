@@ -6,6 +6,6 @@
 | 02/27 | |  [Quimicos](https://github.com/AguaClara/IPSWOT-ES/raw/main/Quimicos.pptx) | |||
 pendiente |  [Entrada](https://github.com/AguaClara/IPSWOT-ES/raw/main/Entrada.pptx) | |[Diseño del tanque de entrada](https://aguaclara.github.io/Textbook/Flow_Control_and_Measurement/ET_Design.html) | [LFOM](https://github.com/AguaClara/IPSWOT-ES/wiki/LFOM) |
 pendiente |  [Entrada](https://github.com/AguaClara/IPSWOT-ES/raw/main/Entrada.pptx) | ||[Rejilla](https://github.com/AguaClara/IPSWOT-ES/wiki/Rejilla) |
-pendiente |  Clarificación | |[Clarificación](https://aguaclara.github.io/Textbook/Clarification/Clarifier_Intro.html) | [Clarificación](https://github.com/AguaClara/IPSWOT-ES/wiki/Clarificación) |
-pendiente |  Clarificación | |[Clarificación]() | |
+pendiente |  [Clarificación](https://github.com/AguaClara/IPSWOT-ES/raw/main/Clarificación.pptx) | |[Clarificación](https://aguaclara.github.io/Textbook/Clarification/Clarifier_Intro.html) | [Clarificación](https://github.com/AguaClara/IPSWOT-ES/wiki/Clarificación) |
+pendiente |  [Clarificación](https://github.com/AguaClara/IPSWOT-ES/raw/main/Clarificación.pptx) | |[Clarificación]() | |
 pendiente |  Filtración | |[Filtración](https://aguaclara.github.io/Textbook/Filtration/Filtration_Intro.html) | [Filtración](https://github.com/AguaClara/IPSWOT-ES/wiki/Filtración) |
