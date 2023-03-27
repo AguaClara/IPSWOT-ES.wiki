@@ -15,9 +15,9 @@ Abre la tabla de variables al lado derecho para ver los resultados del diseño. 
 * orificeNPerRow - matriz de numero de orificios en cada fila
 
 1. Dado las siguientes entradas predeterminadas 
-   * Caudal (Flow): 36 L/s, 
-   * Water Elevation range (m), 0.2
-   * Maximum drill diameter (m) , 0.051
-   * socio de implementación: APP)
+   * Caudal - Flow (L/s): 36, 
+   * Rango de elevación de agua - Water Elevation range (m): 0.2
+   * Diámetro máximo de la broca - Maximum drill diameter (m): 0.051
+   * Socio de implementación - Implementation partner: APP
    1. ¿Cuantas orificios tiene la fila inferior?
   
