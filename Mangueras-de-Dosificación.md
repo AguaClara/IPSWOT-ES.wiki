@@ -28,4 +28,4 @@ En la tabla el número de mangueras es la variable con nombre "N". El largo de l
    1. Haga un cambio en las entradas que permitirá usar mangueras de 1/8". ¿Qué tan largas son las mangueras? 
 1. Haga un diseño para San Francisco de Becerra que tendrá un caudal de 36 L/s y una pérdida de carga de 20 cm.
 
-[Solucion](ss)
+[[Solución Mangueras de Dosificación]]
