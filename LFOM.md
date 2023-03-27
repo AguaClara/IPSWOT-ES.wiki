@@ -13,8 +13,9 @@ Abre la tabla de variables al lado derecho para ver los resultados del diseño. 
 * rowB - distancia entre orificios en el sentido vertical (centro a centro)
 * rowN - numero de filas de orificios
 * orificeNPerRow - matriz de numero de orificios en cada fila
+* orificePerRowN_max - numero máximo de orificios en una fila dado la circunferencia del tubo
 
-1. Dado las siguientes entradas predeterminadas 
+Dado las siguientes entradas predeterminadas 
    * Caudal - Flow (L/s): 36, 
    * Rango de elevación de agua - Water Elevation range (m): 0.2
    * Diámetro máximo de la broca - Maximum drill diameter (m): 0.051
@@ -23,6 +24,12 @@ Abre la tabla de variables al lado derecho para ver los resultados del diseño. 
    * Nivel mínimo de agua - Minimum water level (m) : 0.2
    * Espesor mínimo de la pared de la tubería - Minimum pipe wall thickness (mm) : 3
    * Socio de implementación - Implementation partner: APP
-   1. ¿Cuantos orificios tiene la fila inferior? Puede contarlos, pero es mejor encontrar el numero en la tabla de variables. respuesta: 16 orificeNPerRow [16, ...]
-   1. 
+1. ¿Cuantos orificios tiene la fila inferior? Puede contarlos, pero es mejor encontrar el numero en la tabla de variables. respuesta: 16 orificeNPerRow [16, ...]
+1. ¿Cuantos orificios máximo podría tener una fila? respuesta: 20 orificePerRowN_max
+1. ¿Es menor el numero de orificios actuales que el numero máximo? respuesta: si
+1. ¿Que es el diámetro actual de la broca en pulgadas? respuesta: 0.0381 m = 1.5" orificeD
+1. Porque es que el diámetro actual de la broca es menor que el diámetro máximo de la broca (0.051 m)? respuesta: El diámetro máximo es mayor que el espacio para una fila (20 cm/5 filas es 4 cm)
+1. Busca en tu caja de herramientas y encuentras que la broca con máximo diámetro es de 1". Cambia el diseño para usar este broca. ¿Cuantos orificios tiene la fila inferior? respuesta: 29
+1. ¿Cuantos orificios máximo podría tener una fila? respuesta: 29 orificePerRowN_max
+1. Eso significa que no había espacio para todos los orificios en la primera fila. Aumenta el numero de filas para ver si puedes encontrar un diseño en lo cual el numero de orificios en la primera fila es menos que el máximo. Cuantas filas recomiendas?
   
