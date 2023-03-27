@@ -18,6 +18,11 @@ Abre la tabla de variables al lado derecho para ver los resultados del diseño. 
    * Caudal - Flow (L/s): 36, 
    * Rango de elevación de agua - Water Elevation range (m): 0.2
    * Diámetro máximo de la broca - Maximum drill diameter (m): 0.051
+   * Mínimo filas - Minimum rows: 5
+   * Diámetro nominal máximo - Maximum nominal diameter (inch) : 12
+   * Nivel mínimo de agua - Minimum water level (m) : 0.2
+   * Espesor mínimo de la pared de la tubería - Minimum pipe wall thickness (mm) : 3
    * Socio de implementación - Implementation partner: APP
-   1. ¿Cuantas orificios tiene la fila inferior?
+   1. ¿Cuantos orificios tiene la fila inferior? Puede contarlos, pero es mejor encontrar el numero en la tabla de variables. respuesta: 16 orificeNPerRow [16, ...]
+   1. 
   
