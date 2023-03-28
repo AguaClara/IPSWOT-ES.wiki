@@ -30,6 +30,8 @@ Dado las siguientes entradas predeterminadas
 1. ¿Que es el diámetro actual de la broca en pulgadas? respuesta: 0.0381 m = 1.5" orificeD
 1. Porque es que el diámetro actual de la broca es menor que el diámetro máximo de la broca (0.051 m)? respuesta: El diámetro máximo es mayor que el espacio para una fila (20 cm/5 filas es 4 cm)
 1. Busca en tu caja de herramientas y encuentras que la broca con máximo diámetro es de 1". Cambia el diseño para usar este broca. ¿Cuantos orificios tiene la fila inferior? respuesta: 29
+
+the following doesn't seem helpful
 1. ¿Cuantos orificios máximo podría tener una fila? respuesta: 29 orificePerRowN_max
-1. Eso significa que no había espacio para todos los orificios en la primera fila. Aumenta el numero de filas para ver si puedes encontrar un diseño en lo cual el numero de orificios en la primera fila es menos que el máximo. Cuantas filas recomiendas?
+1. Eso significa que no había espacio para todos los orificios en la primera fila y resulta que el caudal no es lineal con profundidad hasta que el nivel de agua es saliendo de la segunda fila. Si quiere poder medir un caudal aun menAumenta el numero de filas para ver si puedes encontrar un diseño en lo cual el numero de orificios en la primera fila es menos que el máximo. Cuantas filas recomiendas?
   
