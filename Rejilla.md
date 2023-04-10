@@ -16,3 +16,5 @@ Abre la tabla de variables al lado derecho para ver los resultados del diseño. 
 1. Aumenta el diámetro del alambre de 2 mm hasta 5 mm. Que es la nueva porosidad? respuesta: 0.5
 1. El ángulo de la rejilla cambio con el aumento del diámetro del alambre para mantener suficiente area abierta. Se puede ver eso en la vista del lado derecho. Otra opción para aumentar la area es cambiar la profundidad del canal. Aumenta la profundidad del agua aguas abajo de la rejilla hasta 0.5 m. Ver que la rejilla vuelva a ser vertical.
 1. Devuelva el diámetro del alambre a 2 mm y aumenta el caudal a 60 L/s. Intenta obtener un diseño con la rejilla vertical aumentando la maxima perdida de carga. Cuanta perdida de carga es necesario para poder tener la rejilla en posición vertical? respuesta: 0.17 m
+
+[[Solución Rejilla]]
