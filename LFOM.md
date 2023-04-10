@@ -4,7 +4,7 @@ Explorar las relaciones entre los parámetros de diseño del LFOM usando los dis
 
 # Retos
 
-Vamos a explorar el diseño del LFOM (medidor lineal de caudal). Abre el documento de [LFOM]() en Onshape.
+Vamos a explorar el diseño del LFOM (medidor lineal de caudal). Abre el documento de [LFOM](https://cad.onshape.com/documents/49035a16b895fd8095d17a02/w/b76e9410efc3d9f5861e9516/e/c063acb14de8f1f558b02d2d?configuration=HL_min%3D0.2%2Bmeter%3BND_max%3D12.0%3BQm_max%3D36.0%3BTm_min%3D3.0%3BbotRowH%3D0.2%3BdrillD_max%3D0.050800000000000005%2Bmeter%3Bip%3DAPP%3BrowN_min%3D5.0&renderMode=0&uiState=643406dee0ae532f6b2a80aa) en Onshape.
 
 Abre la tabla de variables al lado derecho para ver los resultados del diseño. Aquí hay algunas variables claves con sus definiciones.
 * HL_max - perdida de carga actual con el caudal de diseño.
